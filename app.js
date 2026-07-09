@@ -882,7 +882,7 @@ function render() {
   else if (state.route === "subscribe") app.innerHTML = subscribePage();
   else if (state.route === "account") app.innerHTML = accountPage();
   else if (state.route === "admin") app.innerHTML = adminPage();
-  else if (state.route === "about") app.innerHTML = simplePage("About the Almanac", "A Baltimore Sun-like editorial experience for Howard County sports, built around authority, archives, and paid reader support.");
+  else if (state.route === "about") app.innerHTML = simplePage("About the Almanac", "HoCo Sports Almanac began in 2019 on Facebook, delivering Howard County high school sports content, ranging from features on current players, coaches and teams, to the recent grads competing at the next level(s), to the legendary figures of yesteryear.\n\nThe page has grown to more than 6,000 members, and through shares and algorithms, garnered more than 3 million views from May of 2025 through 2026.\n\nFrom 1980 through 2026, someone in my family has either played or coached on a Howard County high school team in 42 of those 46 years. Many of those years, several were doing one or the other that same year.\n\nI've done extensive research on the history of the sports teams and figures, dating back to the 1940s, when the three county high schools were Elkridge, Harriett Tubman, and Clarksville.\n\nI'm grateful for all of the support I've received. Thank you.");
   else if (state.route === "contact") app.innerHTML = simplePage("Contact", "Route tips, corrections, sponsorship requests, and archive contributions to the editor.");
   else app.innerHTML = homePage();
 }
